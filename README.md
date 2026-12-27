@@ -4,7 +4,7 @@ LLM Pretraining Framework (100B+ Params): Megatron-LM + DeepSpeed + FSDP. Open-s
 # LLM Pretraining Framework (100B+ Parameters)
 
 ## Overview
-This is an **open-source, production-grade framework** for pretraining **Large Language Models (LLMs)** up to 100B+ parameters.  
+This is an **open-source reference framework** for pretraining **Large Language Models (LLMs)** up to 100B+ parameters.  
 It includes:
 - **Simulation mode** with a tiny GPT for local runs
 - **Full HPC configurations** for Megatron-LM + DeepSpeed + PyTorch FSDP
